@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <!-- ==========================================
+         CONFIGURAÇÕES DA PÁGINA
+    =========================================== -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ética Digital | Navegando com Consciência</title>
+
+    <meta name="description"
+        content="Página educativa sobre Ética Digital para estudantes do Ensino Médio.">
+
+    <meta name="author" content="Projeto Educacional">
+
+    <meta name="keywords"
+        content="Ética Digital, cidadania digital, fake news, segurança na internet, cyberbullying, educação digital">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Ícones -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+</head>
+
+<body>
+
+    <!-- =====================================================
+                        BOTÃO VOLTAR AO TOPO
+    ====================================================== -->
+
+    <button id="btn-topo"
+            class="btn-topo"
+            title="Voltar ao topo"
+            aria-label="Voltar ao topo">
+        ↑
+    </button>
+
+
+    <!-- =====================================================
+                    PAINEL DE ACESSIBILIDADE
+    ====================================================== -->
+
+    <aside class="accessibility-bar">
+
+        <button
+            id="btn-accessibility"
+            aria-expanded="false"
+            aria-controls="accessibility-menu"
+            aria-label="Abrir painel de acessibilidade">
+
+            ♿
+
+        </button>
+
+        <div
+            id="accessibility-menu"
+            class="accessibility-menu hidden">
+
+            <h3>Acessibilidade</h3>
+
+            <div class="acc-group">
+
+                <label>Tamanho do Texto</label>
+
+                <div class="btn-row">
+
+                    <button id="btn-font-increase">
+                        A+
+                    </button>
+
+                    <button id="btn-font-reset">
+                        A
+                    </button>
+
+                    <button id="btn-font-decrease">
+                        A-
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="acc-group">
+
+                <label>Visual</label>
+
+                <button id="btn-theme-toggle">
+                    🌙 Modo Escuro
+                </button>
+
+                <button id="btn-contrast">
+                    ⚫ Alto Contraste
+                </button>
+
+            </div>
+
+            <div class="acc-group">
+
+                <label>Leitor de Voz</label>
+
+                <button id="btn-read-text">
+                    🔊 Ler Conteúdo
+                </button>
+
+                <button id="btn-stop-text">
+                    ⏹ Parar Leitura
+                </button>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+                        CABEÇALHO
+    ====================================================== -->
+
+    <header class="hero">
+
+        <div class="container">
+
+            <span class="badge">
+
+                Educação Digital • Ensino Médio
+
+            </span>
+
+            <h1>
+
+                Ética Digital
+
+            </h1>
+
+            <p class="hero-subtitle">
+
+                A tecnologia faz parte da nossa rotina.
+                Utilizá-la com responsabilidade, respeito
+                e consciência é essencial para construir
+                uma internet mais segura para todos.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a
+                    href="#pilares"
+                    class="btn-primary">
+
+                    Conhecer os Pilares
+
+                </a>
+
+                <a
+                    href="#quiz"
+                    class="btn-secondary">
+
+                    Fazer o Quiz
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+                        CONTEÚDO PRINCIPAL
+    ====================================================== -->
+
+    <main>
+
+
+        <!-- ===========================================
+                INTRODUÇÃO
+        ============================================ -->
+
+        <section class="container section">
+
+            <h2>
+
+                O que é Ética Digital?
+
+            </h2>
+
+            <p class="section-desc">
+
+                Ética Digital é o conjunto de atitudes,
+                comportamentos e responsabilidades que devemos
+                adotar ao utilizar computadores,
+                celulares, redes sociais e qualquer outro
+                ambiente virtual.
+
+            </p>
+
+            <div class="intro-grid">
+
+                <article class="intro-card">
+
+                    <div class="intro-icon">
+
+                        🌐
+
+                    </div>
+
+                    <h3>
+
+                        Internet Responsável
+
+                    </h3>
+
+                    <p>
+
+                        Toda publicação realizada na internet
+                        pode alcançar milhares de pessoas.
+                        Antes de compartilhar qualquer conteúdo,
+                        pense nas consequências.
+
+                    </p>
+
+                </article>
+
+                <article class="intro-card">
+
+                    <div class="intro-icon">
+
+                        🤝
+
+                    </div>
+
+                    <h3>
+
+                        Respeito
+
+                    </h3>
+
+                    <p>
+
+                        Atrás de cada perfil existe uma pessoa.
+                        Trate todos com educação, empatia
+                        e responsabilidade.
+
+                    </p>
+
+                </article>
+
+                <article class="intro-card">
+
+                    <div class="intro-icon">
+
+                        🛡️
+
+                    </div>
+
+                    <h3>
+
+                        Segurança
+
+                    </h3>
+
+                    <p>
+
+                        Proteja seus dados pessoais,
+                        utilize senhas fortes
+                        e desconfie de mensagens suspeitas.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ====================================================
+            A ETAPA 1B COMEÇARÁ AQUI
+            (PILARES DA ÉTICA DIGITAL)
+        ===================================================== -->
+      <!-- =====================================================
+                PILARES DA ÉTICA DIGITAL
+====================================================== -->
+
+<section id="pilares" class="container section">
+
+    <h2>Os 8 Pilares da Ética Digital</h2>
+
+    <p class="section-desc">
+
+        A cidadania digital depende de atitudes responsáveis.
+        Conheça os principais pilares para utilizar a tecnologia
+        de maneira consciente.
+
+    </p>
+
+    <div class="cards-grid">
+
+        <!-- Card 1 -->
+
+        <article class="card" tabindex="0">
+
+            <div class="card-icon">🔒</div>
+
+            <h3>Privacidade</h3>
+
+            <p>
+
+                Seus dados pessoais possuem valor.
+                Compartilhe somente o necessário.
+
+            </p>
+
+            <div class="card-extra">
+
+                <strong>Dica:</strong>
+
+                Revise as permissões dos aplicativos
+                e utilize senhas diferentes para cada serviço.
+
+            </div>
+
+        </article>
+
+        <!-- Card 2 -->
+
+        <article class="card" tabindex="0">
+
+            <div class="card-icon">🤝</div>
+
+            <h3>Respeito</h3>
+
+            <p>
+
+                As mesmas regras de educação do mundo real
+                também valem na internet.
+
+            </p>
+
+            <div class="card-extra">
+
+                <strong>Dica:</strong>
+
+                Evite comentários ofensivos e pratique a empatia.
+
+            </div>
+
+        </article>
+
+        <!-- Card 3 -->
+
+        <article class="card" tabindex="0">
+
+            <div class="card-icon">📰</div>
+
+            <h3>Fake News</h3>
+
+            <p>
+
+                Nem toda informação publicada é verdadeira.
+
+            </p>
+
+            <div class="card-extra">
+
+                <strong>Dica:</strong>
+
+                Confira a fonte, a data e procure outras
+                confirmações antes de compartilhar.
+
+            </div>
+
+        </article>
+
+        <!-- Card 4 -->
+
+        <article class="card" tabindex="0">
+
+            <div class="card-icon">👣</div>
+
+            <h3>Pegada Digital</h3>
+
+            <p>
+
+                Tudo o que publicamos pode permanecer
+                disponível por muitos anos.
+
+            </p>
+
+            <div class="card-extra">
+
+                <strong>Dica:</strong>
+
+                Pense se você teria orgulho daquela postagem
+                daqui a cinco anos.
+
+            </div>
+
+        </article>
+
+        <!-- Card 5 -->
+
+        <article class="card" tabindex="0">
+
+            <div class="card-icon">🛡️</div>
+
+            <h3>Segurança</h3>
+
+            <p>
+
+                Navegue com responsabilidade e proteja
+                suas informações pessoais.
+
+            </p>
+
+            <div class="card-extra">
+
+                <strong>Dica:</strong>
+
+                Utilize autenticação em dois fatores sempre
+                que possível.
+
+            </div>
+
+        </article>
+
+        <!-- Card 6 -->
+
+        <article class="card" tabindex="0">
+
+            <div class="card-icon">💬</div>
+
+            <h3>Cyberbullying</h3>
+
+            <p>
+
+                A violência virtual causa consequências
+                reais para as pessoas.
+
+            </p>
+
+            <div class="card-extra">
+
+                <strong>Dica:</strong>
+
+                Nunca participe de humilhações ou divulgue
+                mensagens ofensivas.
+
+            </div>
+
+        </article>
+
+        <!-- Card 7 -->
+
+        <article class="card" tabindex="0">
+
+            <div class="card-icon">⚖️</div>
+
+            <h3>Direitos Autorais</h3>
+
+            <p>
+
+                Respeite o trabalho intelectual
+                de outras pessoas.
+
+            </p>
+
+            <div class="card-extra">
+
+                <strong>Dica:</strong>
+
+                Cite as fontes e não copie conteúdos
+                sem autorização.
+
+            </div>
+
+        </article>
+
+        <!-- Card 8 -->
+
+        <article class="card" tabindex="0">
+
+            <div class="card-icon">💚</div>
+
+            <h3>Cidadania Digital</h3>
+
+            <p>
+
+                A internet pode ser um espaço de aprendizado,
+                colaboração e solidariedade.
+
+            </p>
+
+            <div class="card-extra">
+
+                <strong>Dica:</strong>
+
+                Compartilhe conhecimento e incentive
+                atitudes positivas.
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+            EXEMPLOS DO COTIDIANO
+====================================================== -->
+
+<section class="container section">
+
+    <h2>Situações do Dia a Dia</h2>
+
+    <p class="section-desc">
+
+        Como agir corretamente diante destas situações?
+
+    </p>
+
+    <div class="cards-grid">
+
+        <article class="card">
+
+            <div class="card-icon">📱</div>
+
+            <h3>Recebi uma notícia.</h3>
+
+            <p>
+
+                Antes de compartilhar, pesquise
+                se ela realmente é verdadeira.
+
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <div class="card-icon">📸</div>
+
+            <h3>Quero postar uma foto.</h3>
+
+            <p>
+
+                Pergunte às pessoas envolvidas
+                se elas autorizam a publicação.
+
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <div class="card-icon">💻</div>
+
+            <h3>Uso computador público.</h3>
+
+            <p>
+
+                Nunca deixe sua conta aberta
+                após terminar de utilizar.
+
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <div class="card-icon">🔑</div>
+
+            <h3>Criação de senha.</h3>
+
+            <p>
+
+                Misture letras, números e símbolos.
+                Nunca utilize datas de aniversário.
+
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+        ETAPA 1C CONTINUA A PARTIR DAQUI
+====================================================== -->
+      <!-- =====================================================
+                REFLEXÃO INTERATIVA
+====================================================== -->
+
+<section class="container section">
+
+    <div class="interactive-box">
+
+        <div class="interactive-icon">
+            💡
+        </div>
+
+        <h2>Pense Sobre Isso...</h2>
+
+        <p id="quote-display">
+
+            "Cada ação realizada na internet deixa marcas. Antes de publicar,
+            pergunte a si mesmo: essa atitude demonstra respeito, responsabilidade
+            e ética?"
+
+        </p>
+
+        <button
+            id="btn-new-quote"
+            class="btn-secondary"
+            aria-label="Mostrar uma nova reflexão">
+
+            Nova Reflexão
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+                ESTATÍSTICAS
+====================================================== -->
+
+<section class="container section">
+
+    <h2>Você Sabia?</h2>
+
+    <p class="section-desc">
+
+        A tecnologia conecta bilhões de pessoas todos os dias.
+        Pequenas atitudes fazem grande diferença.
+
+    </p>
+
+    <div class="stats-grid">
+
+        <article class="stat-card">
+
+            <h3 id="contador1">0</h3>
+
+            <p>
+                Pessoas utilizam a internet diariamente.
+            </p>
+
+        </article>
+
+        <article class="stat-card">
+
+            <h3 id="contador2">0</h3>
+
+            <p>
+                Mensagens são compartilhadas a cada minuto.
+            </p>
+
+        </article>
+
+        <article class="stat-card">
+
+            <h3 id="contador3">0</h3>
+
+            <p>
+                Conteúdos falsos circulam todos os dias.
+            </p>
+
+        </article>
+
+        <article class="stat-card">
+
+            <h3 id="contador4">0</h3>
+
+            <p>
+                Pessoas dependem do respeito digital para uma convivência saudável.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+            CÓDIGO DE CONDUTA DIGITAL
+====================================================== -->
+
+<section class="container section">
+
+    <h2>Código de Conduta Digital</h2>
+
+    <p class="section-desc">
+
+        Todo cidadão digital deve praticar atitudes responsáveis.
+
+    </p>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            <span class="timeline-number">1</span>
+
+            <div>
+
+                <h3>Respeite as pessoas.</h3>
+
+                <p>
+                    Nunca utilize a internet para humilhar,
+                    ameaçar ou ofender alguém.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <span class="timeline-number">2</span>
+
+            <div>
+
+                <h3>Pense antes de compartilhar.</h3>
+
+                <p>
+                    Verifique sempre se a informação é verdadeira.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <span class="timeline-number">3</span>
+
+            <div>
+
+                <h3>Proteja sua privacidade.</h3>
+
+                <p>
+                    Evite divulgar documentos,
+                    senhas e dados pessoais.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <span class="timeline-number">4</span>
+
+            <div>
+
+                <h3>Valorize os direitos autorais.</h3>
+
+                <p>
+
+                    Cite as fontes e respeite
+                    o trabalho intelectual.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <span class="timeline-number">5</span>
+
+            <div>
+
+                <h3>Seja exemplo.</h3>
+
+                <p>
+
+                    Utilize a tecnologia para aprender,
+                    ensinar e colaborar.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+                BOAS PRÁTICAS
+====================================================== -->
+
+<section class="container section">
+
+    <h2>Boas Práticas na Internet</h2>
+
+    <div class="tips-grid">
+
+        <div class="tip-card">
+
+            ✅ Utilize senhas fortes.
+
+        </div>
+
+        <div class="tip-card">
+
+            ✅ Ative a autenticação em dois fatores.
+
+        </div>
+
+        <div class="tip-card">
+
+            ✅ Respeite opiniões diferentes.
+
+        </div>
+
+        <div class="tip-card">
+
+            ✅ Denuncie conteúdos ofensivos.
+
+        </div>
+
+        <div class="tip-card">
+
+            ✅ Não compartilhe fake news.
+
+        </div>
+
+        <div class="tip-card">
+
+            ✅ Mantenha seus aplicativos atualizados.
+
+        </div>
+
+        <div class="tip-card">
+
+            ✅ Tenha empatia nas redes sociais.
+
+        </div>
+
+        <div class="tip-card">
+
+            ✅ Utilize a tecnologia para aprender.
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+            ÁREA DO QUIZ
+====================================================== -->
+
+<section
+    id="quiz"
+    class="container section">
+
+    <h2>
+
+        Quiz de Ética Digital
+
+    </h2>
+
+    <p class="section-desc">
+
+        Responda às perguntas para descobrir
+        quanto você conhece sobre cidadania digital.
+
+    </p>
+
+    <div id="quiz-container">
+
+        <!-- O JavaScript criará
+             automaticamente
+             todas as perguntas -->
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+        ETAPA 1D CONTINUA AQUI
+====================================================== -->
+      <!-- =====================================================
+                    BARRA DE PROGRESSO
+====================================================== -->
+
+<section class="container section">
+
+    <div class="quiz-progress">
+
+        <h3>Seu progresso</h3>
+
+        <div class="progress">
+
+            <div
+                id="progress-bar"
+                class="progress-bar">
+
+            </div>
+
+        </div>
+
+        <p id="progress-text">
+
+            Pergunta 1 de 10
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+            RESULTADO DO QUIZ
+====================================================== -->
+
+<section
+    id="quiz-result"
+    class="container section hidden">
+
+    <div class="result-card">
+
+        <div class="result-icon">
+
+            🏆
+
+        </div>
+
+        <h2>
+
+            Resultado Final
+
+        </h2>
+
+        <p>
+
+            Você acertou
+
+        </p>
+
+        <h1 id="score">
+
+            0 / 10
+
+        </h1>
+
+        <h3 id="percentage">
+
+            0%
+
+        </h3>
+
+        <p id="performance-message">
+
+            Excelente trabalho!
+
+        </p>
+
+        <button
+            id="btn-restart"
+            class="btn-primary">
+
+            Refazer Quiz
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+            MATERIAL COMPLEMENTAR
+====================================================== -->
+
+<section class="container section">
+
+    <h2>
+
+        Continue Aprendendo
+
+    </h2>
+
+    <p class="section-desc">
+
+        A cidadania digital é construída todos os dias.
+
+    </p>
+
+    <div class="cards-grid">
+
+        <article class="card">
+
+            <div class="card-icon">
+
+                📖
+
+            </div>
+
+            <h3>
+
+                Leia
+
+            </h3>
+
+            <p>
+
+                Procure conteúdos confiáveis sobre segurança,
+                cidadania e ética digital.
+
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <div class="card-icon">
+
+                🎥
+
+            </div>
+
+            <h3>
+
+                Assista
+
+            </h3>
+
+            <p>
+
+                Utilize vídeos educativos para ampliar
+                seus conhecimentos.
+
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <div class="card-icon">
+
+                💬
+
+            </div>
+
+            <h3>
+
+                Compartilhe
+
+            </h3>
+
+            <p>
+
+                Incentive seus colegas a utilizarem
+                a internet de forma responsável.
+
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+                FRASE FINAL
+====================================================== -->
+
+<section class="container section">
+
+    <div class="message-box">
+
+        <h2>
+
+            "A tecnologia transforma o mundo.
+            A ética transforma as pessoas."
+
+        </h2>
+
+        <p>
+
+            Cada clique representa uma escolha.
+            Faça da internet um lugar melhor.
+
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- =====================================================
+                    RODAPÉ
+====================================================== -->
+
+<footer>
+
+    <div class="container">
+
+        <h3>
+
+            Ética Digital
+
+        </h3>
+
+        <p>
+
+            Projeto educativo desenvolvido para estudantes
+            do Ensino Médio.
+
+        </p>
+
+        <p>
+
+            Desenvolvido com HTML5, CSS3 e JavaScript.
+
+        </p>
+
+        <p>
+
+            © 2026 - Todos os direitos reservados.
+
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================================
+                JAVASCRIPT
+====================================================== -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
